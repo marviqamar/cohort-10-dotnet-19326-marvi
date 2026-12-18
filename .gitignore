@@ -30,3 +30,6 @@ logs/
 # Operating system files
 .DS_Store
 Thumbs.db
+
+# Test results and coverage reports
+**/TestResults/
